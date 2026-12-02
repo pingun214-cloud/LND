@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Soporte Técnico</title>
+</head>
+<body>
+
+    <h2>Solicitud de Soporte Técnico</h2>
+
+    <form action="#" method="post">
+        
+        <label for="nombre">Nombre completo:Rodrigo Torres Álvarez</label><br>
+        <input type="text" id="nombre" name="nombre" required><br><br>
+
+        <label for="correo">Correo electrónico:</label><br>
+        <input type="email" id="correo" name="correo" required><br><br>
+
+        <label for="tipo">Tipo de incidencia:</label><br>
+        <select id="tipo" name="tipo" required>
+            <option value="">Selecciona una opción...</option>
+            <option value="hardware">Hardware (Equipo, teclado, pantalla)</option>
+            <option value="software">Software (Programas, sistema)</option>
+            <option value="red">Red / Internet</option>
+        </select><br><br>
+
+        <label for="prioridad">Prioridad:</label><br>
+        <input type="radio" id="baja" name="prioridad" value="baja" required>
+        <label for="baja">Baja</label>
+        <input type="radio" id="alta" name="prioridad" value="alta">
+        <label for="alta">Alta</label><br><br>
+
+        <label for="descripcion">Descripción del problema:</label><br>
+        <textarea id="descripcion" name="descripcion" rows="4" cols="40" required></textarea><br><br>
+
+        <button type="submit">Enviar solicitud</button>
+        <button type="reset">Limpiar</button>
+
+    </form>
+
+</body>
+</html>
