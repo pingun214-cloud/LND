@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Multimedia - Departamento de Informática</title>
+</head>
+<body>
+
+    <header>
+        <h1>Departamento de Informática - IES</h1>
+        <p>Recursos multimedia del ciclo de ASIR</p>
+    </header>
+
+    <main>
+        
+        <section>
+            <h2>Nuestras instalaciones</h2>
+            <p>Aquí montamos los servidores y hacemos prácticas de redes:</p>
+            <img src="aula-asir.jpg" alt="Aula de ordenadores del departamento de informática" width="500">
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Podcast del departamento</h2>
+            <p>Escucha el resumen de las jornadas tecnológicas:</p>
+            <audio controls>
+                <source src="podcast-informatica.mp3" type="audio/mpeg">
+                <source src="podcast-informatica.ogg" type="audio/ogg">
+                Tu navegador no soporta la reproducción de audio.
+            </audio>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Tutorial: Montaje de un PC</h2>
+            <p>Vídeo explicativo grabado en el taller de hardware:</p>
+            <video width="500" controls>
+                <source src="montaje-pc.mp4" type="video/mp4">
+                <source src="montaje-pc.webm" type="video/webm">
+                Tu navegador no soporta la etiqueta de vídeo.
+            </video>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Ubicación del centro</h2>
+            <p>Cómo llegar a nuestro instituto:</p>
+            <iframe 
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-3.7074%2C40.4153%2C-3.7000%2C40.4180&layer=mapnik" 
+                width="500" 
+                height="300" 
+                title="Mapa de ubicación del centro educativo">
+            </iframe>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Práctica 7 - Lenguajes de Marcas (1º ASIR)</p>
+    </footer>
+
+</body>
+</html>
